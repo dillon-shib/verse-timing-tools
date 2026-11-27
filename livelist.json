@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "network": "bmn-1",
+ "seq": 1795808047,
+ "issued": "2026-11-27T19:34:07.755Z",
+ "expires": "2026-11-30T19:34:07.755Z",
+ "mirrors": [
+  {
+   "url": "https://6976151976.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://4684277730.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://8403267360.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://8252264244.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://7281140654.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://9165080169.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://sparq-bots.github.io/3702681587/",
+   "provider": "github"
+  },
+  {
+   "url": "https://sparq-bots.github.io/3918923441/",
+   "provider": "github"
+  },
+  {
+   "url": "https://sparq-bots.github.io/1322111475/",
+   "provider": "github"
+  },
+  {
+   "url": "https://sparq-bots.github.io/9493345997/",
+   "provider": "github"
+  },
+  {
+   "url": "https://sparq-bots.github.io/6651671124/",
+   "provider": "github"
+  },
+  {
+   "url": "https://sparq-bots.github.io/3194347558/",
+   "provider": "github"
+  },
+  {
+   "url": "https://sparq-bots.github.io/8029447283/",
+   "provider": "github"
+  },
+  {
+   "url": "https://sparq-bots.github.io/6348761908/",
+   "provider": "github"
+  },
+  {
+   "url": "https://8347871756.vercel.app/",
+   "provider": "vercel",
+   "profile": "lite"
+  },
+  {
+   "url": "https://4258308611.vercel.app/",
+   "provider": "vercel",
+   "profile": "lite"
+  },
+  {
+   "url": "https://9692588271.vercel.app/",
+   "provider": "vercel",
+   "profile": "lite"
+  },
+  {
+   "url": "https://8265439524.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://6732707547.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://1595738386.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://3825621264.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://8848612337.surge.sh/",
+   "provider": "surge",
+   "profile": "lite"
+  },
+  {
+   "url": "https://8647157738.surge.sh/",
+   "provider": "surge",
+   "profile": "lite"
+  },
+  {
+   "url": "https://7870447811.surge.sh/",
+   "provider": "surge",
+   "profile": "lite"
+  },
+  {
+   "url": "https://1931920313.surge.sh/",
+   "provider": "surge",
+   "profile": "lite"
+  },
+  {
+   "url": "https://3884822718.surge.sh/",
+   "provider": "surge",
+   "profile": "lite"
+  },
+  {
+   "url": "https://9783879365-b3ee3f.gitlab.io/",
+   "provider": "gitlab",
+   "profile": "lite"
+  },
+  {
+   "url": "https://5327474955-48a281.gitlab.io/",
+   "provider": "gitlab",
+   "profile": "lite"
+  },
+  {
+   "url": "https://4233580590-98a5a3.gitlab.io/",
+   "provider": "gitlab",
+   "profile": "lite"
+  },
+  {
+   "url": "https://1333292958.web.app/",
+   "provider": "firebase",
+   "profile": "lite"
+  }
+ ],
+ "ipfs": {
+  "cid": "bafybeifpgdtgt6tvj7a4nfnmaz4asucc5bizzkmmuwltpx234jo5ay3ddq",
+  "gateways": [
+   "https://{cid}.ipfs.dweb.link/",
+   "https://ipfs.io/ipfs/{cid}/",
+   "https://{cid}.ipfs.w3s.link/",
+   "https://ipfs.filebase.io/ipfs/{cid}/"
+  ]
+ },
+ "channels": {},
+ "sig": {
+  "alg": "ed25519",
+  "key": "t9py7e2EuZjKglF5Snild5RPhL+HTST+T1TKK999PEY=",
+  "value": "cOfVfBwQfNTdJpg2SKhJCL0v/fSC1BouYxtyyPzSAs5/ZAU49fTKyDBPqnOqA6jjFYGBlQIplkoxhNYsvxCoCw=="
+ }
+}

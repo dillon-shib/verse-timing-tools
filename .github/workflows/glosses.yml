@@ -1,0 +1,55 @@
+name: glosses
+# Translates data/meanings.txt into the reader's languages (gloss/<lang>.json).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [data/meanings.txt, scripts/translate_glosses.py]
+
+permissions:
+  contents: write
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        langs:
+          - "fr es pt de ru ar"
+          - "fa ur ps hi ne bn"
+          - "ta my th lo km vi"
+          - "zh ko ja id ms fil"
+          - "tr az uz kk tg mn"
+          - "sw am ha so"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Model (NLLB-200 distilled 600M, int8)
+        run: |
+          pip install -q ctranslate2==4.5.0 sentencepiece==0.2.0 "transformers==4.46.3" torch==2.5.1 --extra-index-url https://download.pytorch.org/whl/cpu
+          ct2-transformers-converter --model facebook/nllb-200-distilled-600M --output_dir nllb --quantization int8 --copy_files sentencepiece.bpe.model
+      - name: Translate
+        run: python scripts/translate_glosses.py nllb ${{ matrix.langs }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gloss-${{ strategy.job-index }}
+          path: gloss/*.json
+
+  save:
+    needs: translate
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: tmp, pattern: 'gloss-*', merge-multiple: true }
+      - name: Commit
+        run: |
+          mkdir -p gloss && cp tmp/*.json gloss/ 2>/dev/null || true
+          git config user.name "worker"; git config user.email "worker@users.noreply.github.com"
+          git add gloss
+          git diff --cached --quiet || git commit -m "glosses: $(ls tmp | wc -l) languages"
+          for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done

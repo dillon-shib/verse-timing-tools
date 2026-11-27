@@ -1,0 +1,240 @@
+{
+ "ALWWFW_DAVR_NT_N": [
+  "alw"
+ ],
+ "ASMBCS_DAVR_FB_N": [
+  "asmfb"
+ ],
+ "BBAABB_DAVR_OT_N": [
+  "bba"
+ ],
+ "BENBCS_DAVR_FB_N": [
+  "benirv"
+ ],
+ "BENBIB_DAVR_FB_N": [
+  "benobcv"
+ ],
+ "BFZTLF.15407_DAVR_NT_N": [
+  "bfz"
+ ],
+ "BFZTLF_DAVR_NT_N": [
+  "bfz"
+ ],
+ "BHDTLF_DAVR_NT_N": [
+  "bhd"
+ ],
+ "BHTTLF_DAVR_NT_N": [
+  "bht"
+ ],
+ "BWOWFW_DAVR_NT_N": [
+  "bwo"
+ ],
+ "CKBBIB_DAVR_FB_N": [
+  "ckb"
+ ],
+ "CTUBSMX_DAVR_OT_N": [
+  "ctucti"
+ ],
+ "CWEWFW_DAVR_NT_N": [
+  "cwe"
+ ],
+ "DNEWFW_DAVR_NT_N": [
+  "dne"
+ ],
+ "DNVWFW_DAVR_NT_N": [
+  "dnv"
+ ],
+ "DWRWFW.23838_DAVR_NT_N": [
+  "dwrl",
+  "dwrNT"
+ ],
+ "DWRWFW_DAVR_FB_N": [
+  "dwrl"
+ ],
+ "EWEBIB_DAVR_FB_N": [
+  "ewe"
+ ],
+ "GAXWFW.01446_DAVR_FB_N": [
+  "gax"
+ ],
+ "GAZBIB_DAVR_FB_N": [
+  "gaz"
+ ],
+ "GMVWFW_DAVR_FB_N": [
+  "gmve",
+  "gmvl"
+ ],
+ "GOFWFW_DAVR_FB_N": [
+  "gofe",
+  "gofl"
+ ],
+ "GUJBCS_DAVR_FB_N": [
+  "guj2017"
+ ],
+ "GYLWFW_DAVR_NT_N": [
+  "gyl"
+ ],
+ "HAUBIB_DAVR_FB_N": [
+  "hausa"
+ ],
+ "HILBIB_DAVR_FB_N": [
+  "hil"
+ ],
+ "HINBIB_DAVR_FB_N": [
+  "hincv"
+ ],
+ "HNEBIB_DAVR_FB_N": [
+  "hne"
+ ],
+ "IBOBIB_DAVR_FB_N": [
+  "ibo"
+ ],
+ "JNJWFW_DAVR_NT": [
+  "jnje"
+ ],
+ "KANBIB_DAVR_FB_N": [
+  "kanokcv"
+ ],
+ "KANUW_DAVR_FB_N": [
+  "kanirv"
+ ],
+ "KDCWFW_DAVR_NT_N": [
+  "kdc2014"
+ ],
+ "LINBIB_DAVR_FB_N": [
+  "lin"
+ ],
+ "LUOBIB_DAVR_FB_N": [
+  "luo"
+ ],
+ "MALBCS_DAVR_FB_N": [
+  "mal"
+ ],
+ "MALBIB_DAVR_FB_N": [
+  "malc"
+ ],
+ "MARBCS_DAVR_FB_N": [
+  "mar"
+ ],
+ "MDYBSE_DAVR_FB_N": [
+  "mdyeth"
+ ],
+ "MFXWFW_DAVR_NT_N": [
+  "mfxe",
+  "mfxl"
+ ],
+ "MGHWFW_DAVR_NT_N": [
+  "mgh2016"
+ ],
+ "MPAWFW_DAVR_NT_N": [
+  "mpa"
+ ],
+ "NAGBCS_DAVR_NT_N": [
+  "nag"
+ ],
+ "NDEBIB_DAVR_FB_N": [
+  "nde"
+ ],
+ "NDJWFW_DAVR_NT_N": [
+  "ndj"
+ ],
+ "NGPWFW_DAVR_NT_N": [
+  "ngp"
+ ],
+ "NHRBOT_DAVR_NT_N": [
+  "nhr"
+ ],
+ "NNQWFW_DAVR_NT_N": [
+  "nnq"
+ ],
+ "NPIBIB_DAVR_FB_N": [
+  "npioncb"
+ ],
+ "NPIDWMC_DAVR_NT_N": [
+  "npiulb"
+ ],
+ "ORYBCS_DAVR_FB_N": [
+  "ory"
+ ],
+ "OYDWFW_DAVR_NT_N": [
+  "oyde"
+ ],
+ "PESBIB_DAVR_FB_N": [
+  "pesopcb"
+ ],
+ "POYWFW_DAVR_NT_N": [
+  "poy"
+ ],
+ "QUBWBT_DAVR_OT_N": [
+  "qub"
+ ],
+ "RMCWFW_DAVR_OT_N": [
+  "rmc"
+ ],
+ "RMNWFW.15997_DAVR_NT_N": [
+  "rmna"
+ ],
+ "RMYWFW.26621_DAVR_NT_N": [
+  "rmyGurbet"
+ ],
+ "RUFWFW_DAVR_NT_N": [
+  "ruf"
+ ],
+ "SBYWFW_DAVR_NT_N": [
+  "sby"
+ ],
+ "SOMSIM_DAVR_OT_N": [
+  "som"
+ ],
+ "SUZWBT_DAVR_OT_N": [
+  "suzBl"
+ ],
+ "TAMBCS_DAVR_FB_N": [
+  "tam2017"
+ ],
+ "TAMBIB_DAVR_FB_N": [
+  "tamtcv"
+ ],
+ "TELBCS_DAVR_FB_N": [
+  "tel2017"
+ ],
+ "TODPBT_DAVR_OT_N": [
+  "tod"
+ ],
+ "TVNWFW_DAVR_NT_N": [
+  "tvn"
+ ],
+ "TWIBIB.00360_DAVR_FB_N": [
+  "twiasante"
+ ],
+ "TWIBIB.02272_DAVR_FB_N": [
+  "twi"
+ ],
+ "UKRBIB_DAVR_NT_N": [
+  "ukronpu"
+ ],
+ "URDBCS_DAVR_FB_N": [
+  "urd"
+ ],
+ "VIDWFW_DAVR_NT_N": [
+  "vid"
+ ],
+ "VIEBIB_DAVR_FB_N": [
+  "vieovcb"
+ ],
+ "YALPBT_DAVR_OT_N": [
+  "yal"
+ ],
+ "YORBIB_DAVR_FB_N": [
+  "yor"
+ ],
+ "ZAJPBT_DAVR_NT_N": [
+  "zaj"
+ ],
+ "ZIWWFW_DAVR_NT_N": [
+  "ziw"
+ ],
+ "HINUW_DAVR_FB_N": [
+  "hin2017"
+ ]
+}

@@ -14,7 +14,7 @@ Writes timings/<REC_ID>/<BOOK>.json:
 Method: Meta's MMS forced-alignment model (torchaudio MMS_FA, 1,100+ languages).
 The chapter title and any music before or after the reading are absorbed by "*" tokens.
 """
-import json, os, re, subprocess, sys, tempfile, unicodedata, urllib.request
+import json, os, re, subprocess, sys, unicodedata, urllib.request
 
 import torch, torchaudio
 import torchaudio.functional as F
@@ -59,12 +59,10 @@ def words_of(text, iso):
     return [w.strip("'") for w in s.split() if w.strip("'")]
 
 def load_wav(mp3_bytes):
-    with tempfile.TemporaryDirectory() as d:
-        src, dst = os.path.join(d, 'a.mp3'), os.path.join(d, 'a.wav')
-        open(src, 'wb').write(mp3_bytes)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-ac', '1', '-ar', str(SR), dst], check=True)
-        wav, sr = torchaudio.load(dst)
-    return wav
+    """MP3 bytes -> 1 x N float tensor, 16 kHz mono (decoded by ffmpeg, no audio backend needed)."""
+    out = subprocess.run(['ffmpeg', '-v', 'error', '-i', 'pipe:0', '-ac', '1', '-ar', str(SR), '-f', 'f32le', 'pipe:1'],
+                         input=mp3_bytes, capture_output=True, check=True).stdout
+    return torch.frombuffer(bytearray(out), dtype=torch.float32).unsqueeze(0)
 
 def emissions(model, wav):
     parts = []
@@ -123,7 +121,7 @@ def main():
     bundle = torchaudio.pipelines.MMS_FA
     model = bundle.get_model(with_star=True).eval()
     DICT = bundle.get_dict(star='*')
-    result = {}
+    result, errors = {}, 0
     for ch in sorted(files):
         verses = text.get(str(ch))
         if not verses:
@@ -132,12 +130,14 @@ def main():
             wav = load_wav(get(f'{DBS}/{rec}/{files[ch]}'))
             r = align_chapter(model, DICT, wav, verses, iso)
         except Exception as e:
-            print(f'{book} {ch}: {e}', flush=True); continue
+            print(f'{book} {ch}: {e}', flush=True); errors += 1; continue
         if r:
             result[str(ch)] = r
             print(f'{book} {ch}: {len(verses)} verses, confidence {r["q"]}', flush=True)
         else:
             print(f'{book} {ch}: skipped (audio and text do not match)', flush=True)
+    if errors and not result:
+        sys.exit(f'{book}: every chapter failed; nothing saved so it is tried again next run')
     os.makedirs(f'timings/{rec}', exist_ok=True)
     with open(f'timings/{rec}/{book}.json', 'w') as f:
         json.dump(result, f, separators=(',', ':'))

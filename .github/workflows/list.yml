@@ -1,0 +1,22 @@
+name: list
+# Hourly copy of the newest signed mirror list (livelist.json).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 * * * *'
+permissions:
+  contents: write
+concurrency: { group: list, cancel-in-progress: false }
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/list.mjs
+      - run: |
+          git config user.name "worker"; git config user.email "worker@users.noreply.github.com"
+          git add livelist.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -q -m "list"; for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done; }

@@ -29,7 +29,7 @@ jobs:
         with: { python-version: '3.11' }
       - name: Model (NLLB-200 distilled 600M, int8)
         run: |
-          pip install -q ctranslate2==4.5.0 sentencepiece==0.2.0 "transformers==4.46.3" torch==2.5.1 --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -q "ctranslate2>=4.6.0" sentencepiece==0.2.0 "transformers==4.46.3" torch==2.5.1 --extra-index-url https://download.pytorch.org/whl/cpu
           ct2-transformers-converter --model facebook/nllb-200-distilled-600M --output_dir nllb --quantization int8 --copy_files sentencepiece.bpe.model
       - name: Translate
         run: python scripts/translate_glosses.py nllb ${{ matrix.langs }}

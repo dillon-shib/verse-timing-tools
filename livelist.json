@@ -1,9 +1,9 @@
 {
  "v": 1,
  "network": "bmn-1",
- "seq": 1796755453,
- "issued": "2026-12-08T18:44:13.039Z",
- "expires": "2026-12-11T18:44:13.039Z",
+ "seq": 1796943551,
+ "issued": "2026-12-10T22:59:11.261Z",
+ "expires": "2026-12-13T22:59:11.261Z",
  "mirrors": [
   {
    "url": "https://6976151976.pages.dev/",
@@ -151,6 +151,6 @@
  "sig": {
   "alg": "ed25519",
   "key": "t9py7e2EuZjKglF5Snild5RPhL+HTST+T1TKK999PEY=",
-  "value": "F3VUcMkqi6GnVjLTHXL1+YDCbSL0uaSt9wInqxr2NJ1/xtFox5zPhLhZTdWHLRbfT6QV1DIGPrJGN97I7pkCDQ=="
+  "value": "uGef1bm/FcxTSpR3XYuXMDu6fnjX4fpkyhn3vu7Zgd2nGasYwCczmpnFBw+WqPc3d8Dxdg5yo7vuA8vGy/WUBA=="
  }
 }

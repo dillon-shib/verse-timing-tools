@@ -14,7 +14,7 @@ Writes timings/<REC_ID>/<BOOK>.json:
 Method: Meta's MMS forced-alignment model (torchaudio MMS_FA, 1,100+ languages).
 The chapter title and any music before or after the reading are absorbed by "*" tokens.
 """
-import json, os, re, subprocess, sys, unicodedata, urllib.request
+import json, os, re, subprocess, sys, unicodedata, urllib.request, urllib.parse
 
 import torch, torchaudio
 import torchaudio.functional as F
@@ -27,6 +27,8 @@ SR = 16000
 CHUNK = 30 * SR
 
 def get(url):
+    # File names like "10_2 Samuel_018.mp3" have spaces: encode them for the URL.
+    url = urllib.parse.quote(url, safe=':/?=&%')
     req = urllib.request.Request(url, headers={'User-Agent': 'verse-timing-tools (github.com/dillon-shib/verse-timing-tools)'})
     with urllib.request.urlopen(req, timeout=120) as r:
         return r.read()

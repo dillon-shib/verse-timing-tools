@@ -49,7 +49,8 @@ jobs:
         with: { path: ~/.cache/torch, key: mms-fa-v1 }
       - name: Tools
         run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg unzip >/dev/null
+          for i in 1 2 3 4; do sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg unzip >/dev/null && break; sleep 20; done
+          command -v ffmpeg
           pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
           pip install -q uroman==1.3.1.1 numpy
       - name: Text
@@ -58,6 +59,8 @@ jobs:
           unzip -q t.zip -d usfm
           node scripts/text.mjs usfm text
       - name: Align ${{ matrix.rec }} ${{ matrix.book }}
+        # A book that can't be aligned yet is retried next run; it shouldn't mark the whole run failed.
+        continue-on-error: true
         run: python scripts/align.py "${{ matrix.rec }}" "${{ matrix.iso }}" text "${{ matrix.book }}"
       - uses: actions/upload-artifact@v4
         with:
@@ -70,7 +73,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - id: d1
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { path: timings, pattern: 't-*', merge-multiple: true }
+      - if: steps.d1.outcome == 'failure'
+        run: sleep 60
+      - if: steps.d1.outcome == 'failure'
+        uses: actions/download-artifact@v4
         with: { path: timings, pattern: 't-*', merge-multiple: true }
       - name: Commit
         run: |

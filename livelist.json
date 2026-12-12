@@ -1,9 +1,9 @@
 {
  "v": 1,
  "network": "bmn-1",
- "seq": 1796943551,
- "issued": "2026-12-10T22:59:11.261Z",
- "expires": "2026-12-13T22:59:11.261Z",
+ "seq": 1797068674,
+ "issued": "2026-12-12T09:44:34.679Z",
+ "expires": "2026-12-15T09:44:34.679Z",
  "mirrors": [
   {
    "url": "https://6976151976.pages.dev/",
@@ -139,7 +139,7 @@
   }
  ],
  "ipfs": {
-  "cid": "bafybeiek4d5i5mg377lvrbvlbpvtic6fedsvmyqvmyp766prxsoxorin7y",
+  "cid": "bafybeigmov7mhoat4frg42v3deqm6rs7nb6i266itx733ak6fpuryv3hje",
   "gateways": [
    "https://{cid}.ipfs.dweb.link/",
    "https://ipfs.io/ipfs/{cid}/",
@@ -151,6 +151,6 @@
  "sig": {
   "alg": "ed25519",
   "key": "t9py7e2EuZjKglF5Snild5RPhL+HTST+T1TKK999PEY=",
-  "value": "uGef1bm/FcxTSpR3XYuXMDu6fnjX4fpkyhn3vu7Zgd2nGasYwCczmpnFBw+WqPc3d8Dxdg5yo7vuA8vGy/WUBA=="
+  "value": "tB81KVqqc9HzKa0K4RtXtMhzdMo8ga3wZ/0vV3/J4B6thsE6F9/SFggLonXydJ5786XothoORnpGewIBlY5WDg=="
  }
 }

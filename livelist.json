@@ -1,9 +1,9 @@
 {
  "v": 1,
  "network": "bmn-1",
- "seq": 1797343602,
- "issued": "2026-12-15T14:06:42.466Z",
- "expires": "2026-12-18T14:06:42.466Z",
+ "seq": 1797410652,
+ "issued": "2026-12-16T08:44:12.207Z",
+ "expires": "2026-12-19T08:44:12.207Z",
  "mirrors": [
   {
    "url": "https://sparq-bots.github.io/3702681587/",
@@ -38,33 +38,19 @@
    "provider": "github"
   },
   {
-   "url": "https://3956109049.vercel.app/",
+   "url": "https://3808888943.vercel.app/",
    "provider": "vercel",
    "profile": "lite"
   },
   {
-   "url": "https://3697443631.vercel.app/",
+   "url": "https://5356631321.vercel.app/",
    "provider": "vercel",
    "profile": "lite"
   },
   {
-   "url": "https://8357782100.vercel.app/",
+   "url": "https://9628502804.vercel.app/",
    "provider": "vercel",
    "profile": "lite"
-  },
-  {
-   "url": "https://6732707547.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
-  },
-  {
-   "url": "https://1595738386.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
   },
   {
    "url": "https://3825621264.pages.dev/",
@@ -110,10 +96,24 @@
   },
   {
    "url": "https://2743157259.pages.dev/",
-   "provider": "cloudflare"
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
   },
   {
    "url": "https://3555919718.pages.dev/",
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
+  },
+  {
+   "url": "https://1525338444.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://4204573907.pages.dev/",
    "provider": "cloudflare"
   },
   {
@@ -184,6 +184,6 @@
  "sig": {
   "alg": "ed25519",
   "key": "t9py7e2EuZjKglF5Snild5RPhL+HTST+T1TKK999PEY=",
-  "value": "wCVPnrx4ptG6AXy6B7oYWFeL32deg2qq5iD9zSpRZTmnkaqvljLvt4zYuJJNYp5nkbHOMUlf/rEZF8K3ADAoCg=="
+  "value": "2dxfYL7IUMJRUbjUfxTPnUgW+qt1J/Vj8wJUa8iQ2LHbmd40mgkf3gL/waFnjJifVDrieaMrNcvEFu+5T7gMBg=="
  }
 }

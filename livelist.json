@@ -1,17 +1,10 @@
 {
  "v": 1,
  "network": "bmn-1",
- "seq": 1797272731,
- "issued": "2026-12-14T18:25:31.441Z",
- "expires": "2026-12-17T18:25:31.441Z",
+ "seq": 1797343602,
+ "issued": "2026-12-15T14:06:42.466Z",
+ "expires": "2026-12-18T14:06:42.466Z",
  "mirrors": [
-  {
-   "url": "https://9165080169.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
-  },
   {
    "url": "https://sparq-bots.github.io/3702681587/",
    "provider": "github"
@@ -45,35 +38,19 @@
    "provider": "github"
   },
   {
-   "url": "https://8347871756.vercel.app/",
+   "url": "https://3956109049.vercel.app/",
    "provider": "vercel",
-   "profile": "lite",
-   "blockedIn": [
-    "CN"
-   ]
+   "profile": "lite"
   },
   {
-   "url": "https://4258308611.vercel.app/",
+   "url": "https://3697443631.vercel.app/",
    "provider": "vercel",
-   "profile": "lite",
-   "blockedIn": [
-    "CN"
-   ]
+   "profile": "lite"
   },
   {
-   "url": "https://9692588271.vercel.app/",
+   "url": "https://8357782100.vercel.app/",
    "provider": "vercel",
-   "profile": "lite",
-   "blockedIn": [
-    "CN"
-   ]
-  },
-  {
-   "url": "https://8265439524.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
+   "profile": "lite"
   },
   {
    "url": "https://6732707547.pages.dev/",
@@ -98,22 +75,45 @@
   },
   {
    "url": "https://2754879440.pages.dev/",
-   "provider": "cloudflare"
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
   },
   {
    "url": "https://6314324942.pages.dev/",
-   "provider": "cloudflare"
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
   },
   {
    "url": "https://3686493381.pages.dev/",
-   "provider": "cloudflare"
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
   },
   {
    "url": "https://1590218927.pages.dev/",
-   "provider": "cloudflare"
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
   },
   {
    "url": "https://9205316009.pages.dev/",
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
+  },
+  {
+   "url": "https://2743157259.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://3555919718.pages.dev/",
    "provider": "cloudflare"
   },
   {
@@ -184,6 +184,6 @@
  "sig": {
   "alg": "ed25519",
   "key": "t9py7e2EuZjKglF5Snild5RPhL+HTST+T1TKK999PEY=",
-  "value": "DZXdeHBb8SAQTb7WrqvlBRnZIcSn6tr29Bto9PzZ7Ta83o2mHse9qG231ps0ODP8T47WYNX6DPmQfw2qGpn3BA=="
+  "value": "wCVPnrx4ptG6AXy6B7oYWFeL32deg2qq5iD9zSpRZTmnkaqvljLvt4zYuJJNYp5nkbHOMUlf/rEZF8K3ADAoCg=="
  }
 }

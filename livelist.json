@@ -1,9 +1,9 @@
 {
  "v": 1,
  "network": "bmn-1",
- "seq": 1797455686,
- "issued": "2026-12-16T21:14:46.891Z",
- "expires": "2026-12-19T21:14:46.891Z",
+ "seq": 1797487455,
+ "issued": "2026-12-17T06:04:15.630Z",
+ "expires": "2026-12-20T06:04:15.630Z",
  "mirrors": [
   {
    "url": "https://sparq-bots.github.io/3702681587/",
@@ -38,33 +38,9 @@
    "provider": "github"
   },
   {
-   "url": "https://6404686333.vercel.app/",
+   "url": "https://9792521384.vercel.app/",
    "provider": "vercel",
    "profile": "lite"
-  },
-  {
-   "url": "https://1425919698.vercel.app/",
-   "provider": "vercel",
-   "profile": "lite"
-  },
-  {
-   "url": "https://8080907661.vercel.app/",
-   "provider": "vercel",
-   "profile": "lite"
-  },
-  {
-   "url": "https://6314324942.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
-  },
-  {
-   "url": "https://3686493381.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
   },
   {
    "url": "https://1590218927.pages.dev/",
@@ -110,10 +86,24 @@
   },
   {
    "url": "https://4785107640.pages.dev/",
-   "provider": "cloudflare"
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
   },
   {
    "url": "https://3547603120.pages.dev/",
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
+  },
+  {
+   "url": "https://2136076042.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://2804030852.pages.dev/",
    "provider": "cloudflare"
   },
   {
@@ -139,6 +129,16 @@
   {
    "url": "https://3884822718.surge.sh/",
    "provider": "surge",
+   "profile": "lite"
+  },
+  {
+   "url": "https://2705091854.vercel.app/",
+   "provider": "vercel",
+   "profile": "lite"
+  },
+  {
+   "url": "https://8570383364.vercel.app/",
+   "provider": "vercel",
    "profile": "lite"
   },
   {
@@ -184,6 +184,6 @@
  "sig": {
   "alg": "ed25519",
   "key": "t9py7e2EuZjKglF5Snild5RPhL+HTST+T1TKK999PEY=",
-  "value": "EoRPdcE+/+vMaNJm3czm6CL/uajlNBeLZ3bC26yfanVj10oH1WsEqo3jR3V9dfmoL/EpeAMtGW70AC3LKeUIBg=="
+  "value": "0ec2hvOJj4q+mYsuQwlvB74ef3A2W8hkMmt55Jv7s+m2OqV6AilZL6RJ3q5C5MK1G+SC07d/gmzUfEgcjpDUCQ=="
  }
 }

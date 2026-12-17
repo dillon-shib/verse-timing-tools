@@ -1,9 +1,9 @@
 {
  "v": 1,
  "network": "bmn-1",
- "seq": 1797487455,
- "issued": "2026-12-17T06:04:15.630Z",
- "expires": "2026-12-20T06:04:15.630Z",
+ "seq": 1797513754,
+ "issued": "2026-12-17T13:22:34.386Z",
+ "expires": "2026-12-20T13:22:34.386Z",
  "mirrors": [
   {
    "url": "https://sparq-bots.github.io/3702681587/",
@@ -38,39 +38,6 @@
    "provider": "github"
   },
   {
-   "url": "https://9792521384.vercel.app/",
-   "provider": "vercel",
-   "profile": "lite"
-  },
-  {
-   "url": "https://1590218927.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
-  },
-  {
-   "url": "https://9205316009.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
-  },
-  {
-   "url": "https://2743157259.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
-  },
-  {
-   "url": "https://3555919718.pages.dev/",
-   "provider": "cloudflare",
-   "blockedIn": [
-    "CN"
-   ]
-  },
-  {
    "url": "https://1525338444.pages.dev/",
    "provider": "cloudflare",
    "blockedIn": [
@@ -100,10 +67,32 @@
   },
   {
    "url": "https://2136076042.pages.dev/",
-   "provider": "cloudflare"
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
   },
   {
    "url": "https://2804030852.pages.dev/",
+   "provider": "cloudflare",
+   "blockedIn": [
+    "CN"
+   ]
+  },
+  {
+   "url": "https://8839682578.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://2845414009.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://2332906128.pages.dev/",
+   "provider": "cloudflare"
+  },
+  {
+   "url": "https://6495357188.pages.dev/",
    "provider": "cloudflare"
   },
   {
@@ -134,10 +123,21 @@
   {
    "url": "https://2705091854.vercel.app/",
    "provider": "vercel",
-   "profile": "lite"
+   "profile": "lite",
+   "blockedIn": [
+    "CN"
+   ]
   },
   {
    "url": "https://8570383364.vercel.app/",
+   "provider": "vercel",
+   "profile": "lite",
+   "blockedIn": [
+    "CN"
+   ]
+  },
+  {
+   "url": "https://4625543637.vercel.app/",
    "provider": "vercel",
    "profile": "lite"
   },
@@ -184,6 +184,6 @@
  "sig": {
   "alg": "ed25519",
   "key": "t9py7e2EuZjKglF5Snild5RPhL+HTST+T1TKK999PEY=",
-  "value": "0ec2hvOJj4q+mYsuQwlvB74ef3A2W8hkMmt55Jv7s+m2OqV6AilZL6RJ3q5C5MK1G+SC07d/gmzUfEgcjpDUCQ=="
+  "value": "emBw0MQwK/gYHubD4gLNeK6vr7s/o1vXF2Bl9iOtwwXwun5ncHP8nfrr8rDnbD1GhSUmRcM4oDAYBo0qhuZADQ=="
  }
 }
